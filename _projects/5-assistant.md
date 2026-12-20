@@ -3,7 +3,14 @@ title: "PUMC-Colposcopy report interpretation assistant"
 collection: projects
 type: "med-llm"
 permalink: /projects/assistant
-venue: "HKUST(GZ) Medical Data Inteligence Lab, "
+venue: "HKUST(GZ) Medical Data Intelligence Lab"
+partner: Peking Union Medical College (北京协和医学院)
+overview:
+  order: 1
+  title: Colposcopy Report Assistant
+  image: assistant_architecture.jpeg
+  alt: How the assistant processes reports and retrieves medical knowledge
+  summary: The assistant gives patients a plain-language explanation of the medical terms and findings in their colposcopy reports.
 date: 2024-11-01
 location: "HKUST(GZ)"
 ---

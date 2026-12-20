@@ -4,12 +4,16 @@
   <ol class="news__list">
     {% for item in news_items %}
       <li class="news__item">
-        <time class="news__date" datetime="{{ item.date }}">{{ item.date }}</time>
+        {% if item.date %}
+          <time class="news__date" datetime="{{ item.date | replace: '.', '-' }}">{{ item.date }}</time>
+        {% endif %}
         <div class="news__body">
           <p class="news__title">
-            {% if item.tag %}
-              <span class="news__tag news__tag--{{ item.tag | downcase }}">{{ item.tag }}</span>
-            {% endif %}
+            {% assign single_tag = item.tag | split: "," %}
+            {% assign tags = item.tags | default: single_tag %}
+            {% for tag in tags %}
+              <span class="news__tag news__tag--{{ tag | slugify }}">{{ tag | escape }}</span>
+            {% endfor %}
             {% assign news_title = item.title | markdownify | remove: "<p>" | remove: "</p>" | strip %}
             {% if item.url %}
               <a href="{{ item.url }}">{{ news_title }}</a>

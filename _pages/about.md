@@ -10,12 +10,13 @@ redirect_from:
 
 I am currently a PhD student at the Hong Kong University of Science and Technology (Guangzhou), under the supervision of Prof. [Lei Chen](https://cse.hkust.edu.hk/~leichen/) and Prof. [Jia Li](https://sites.google.com/view/lijia).
 
-Before joining HKUST (GZ), I worked as an software engineer at Tencent. I also gained experience as an intern at Tencent (2020) and Lenovo Research (2019). I earned my B.E. degree from Beijing Jiaotong University under the supervision of Prof. [Guofang Fan](https://faculty.bjtu.edu.cn/eaie/9079.html) and completed my M.Sc. in Telecommunications at the Hong Kong University of Science and Technology, where I was guided by Prof. [Danny Tsang](https://eetsang.home.ece.ust.hk/).
+Before joining HKUST (GZ), I worked as a software engineer at Tencent. I also gained experience as an intern at Tencent (2020) and Lenovo Research (2019). I earned my M.Sc. in Telecommunications at the Hong Kong University of Science and Technology under the guidance of Prof. [Danny Tsang](https://eetsang.home.ece.ust.hk/). Before that, I completed my B.E. at Beijing Jiaotong University under the supervision of Prof. [Guofang Fan](https://faculty.bjtu.edu.cn/eaie/9079.html).
 
-My research interests include:
+My research focuses on three areas.
 
-- Multi-turn agent systems and their internal techniques, including clinical reasoning and memory.
-- Human–computer interaction systems that advance human–AI collaboration and the usability of AI applications.
+- **Medical AI Agents**
+- **Knowledge-Grounded Reasoning**
+- **Human–AI Interaction in Real-World Applications**
 
 My goal is to become a researcher who effectively bridges theory with practical applications.
 

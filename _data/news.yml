@@ -1,13 +1,16 @@
 # Homepage news. Add a new item anywhere in the list.
-# Newest dates are shown first. Use date as YYYY.MM.
+# Newest dates are shown first. Use YYYY.MM or omit an unknown date.
 #
 # - date: "2026.12"
-#   tag: Talk            # Paper, Award, Talk, or News
+#   tags: [Talk]         # e.g. [Paper, CCF-A], [Award], or [News]
 #   title: "Short headline"
 #   text: "One or two sentences."
 #   url: "https://example.com"   # optional
 
+- date: "2026.12"
+  tags: [Paper, CCF-A]
+  title: "**BirdRead** has been accepted to **CHI 2027**. It helps readers examine a paper’s claims through guided questions and a visual map of related work. Congratulations to my coauthors!"
+
 - date: "2026.11"
-  tag: Paper
-  title: "One cooperation paper has been accepted to the **KDD 2027**. Congratulations to Liping!"
-  text: ""
+  tags: [Paper, CCF-A]
+  title: "**GraphR²** has been accepted to **KDD 2027 (Research Track)**. It uses hierarchical training to help models combine reasoning steps and generalize to new graphs. Congratulations to my coauthors!"

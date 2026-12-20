@@ -3,7 +3,13 @@ title: "Data Management Platform"
 collection: projects
 type: "data-manager"
 permalink: /projects/data-manager
-venue: "HKUST(GZ) Medical Data Inteligence Lab, "
+venue: "HKUST(GZ) Medical Data Intelligence Lab"
+overview:
+  order: 4
+  title: Medical Data Manager
+  image: data-manager.jpeg
+  alt: Medical image management interface
+  summary: The platform lets research teams organize medical images, review labels, and run analyses directly on their datasets.
 date: 2024-03-15
 location: "HKUST(GZ)"
 ---

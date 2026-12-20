@@ -1,0 +1,17 @@
+- id: graphr2
+  title: "GraphR²: Complexity-Aligned Hierarchical Learning for Generalizable and Compositional Graph Reasoning"
+  authors: "Liping Wang, Zuohan Wu, **Cheng Zhang**, Xujia Li, Lei Chen"
+  venue: KDD 2027
+  track: Research Track
+  rank: CCF-A
+  image: graphr2.svg
+  alt: "Illustration of simple graph paths combined into a more complex graph."
+  topics: [Graph reasoning, Compositionality, Hierarchical training]
+
+- id: birdread
+  title: "BirdRead: Probe-Driven Bird's-Eye View for Scope-Grounded Critical Paper Reading via Conversational Agentic Media"
+  authors: "Wenshuo Zhang, **Cheng Zhang**, Baiqiao Zhang, Shuchang Xu, Huamin Qu, Leixian Shen"
+  venue: CHI 2027
+  # Interface preview from https://zhang373.github.io/research/
+  image: birdread.jpg
+  alt: "BirdRead displaying a paper alongside a research graph and a comparison table."

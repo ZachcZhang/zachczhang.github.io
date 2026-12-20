@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="1200" height="600">
+  <title>GraphR² concept illustration</title>
+  <desc>Two short paths join at a shared node to form a longer path in a graph.</desc>
+  <defs>
+    <g id="path" stroke="currentColor" stroke-width="6" fill="white">
+      <path d="M0 0l48-38 48 38" fill="none"/>
+      <circle r="10"/><circle cx="48" cy="-38" r="10"/><circle cx="96" r="10"/>
+    </g>
+  </defs>
+  <rect width="600" height="300" fill="white"/>
+  <g font-family="Helvetica, Arial, sans-serif" text-anchor="middle" fill="#31475f">
+    <text x="300" y="46" font-size="26" font-weight="bold">GraphR²</text>
+    <text x="510" y="38" font-size="14" fill="#596875">Concept illustration</text>
+    <text x="130" y="272" font-size="20">Simple paths</text>
+    <text x="432" y="272" font-size="20">Composed path</text>
+  </g>
+  <g fill="#f1f7ff" stroke="#bfd6f0" stroke-width="2" stroke-dasharray="6 5">
+    <rect x="38" y="64" width="184" height="80" rx="18"/>
+    <rect x="38" y="158" width="184" height="80" rx="18" fill="#fff6eb" stroke="#efc18a"/>
+  </g>
+  <use href="#path" x="82" y="123" color="#196bc0"/>
+  <use href="#path" x="82" y="217" color="#df781f"/>
+  <g stroke="#627787" stroke-width="4" fill="none" stroke-linejoin="round">
+    <path d="M230 104h10l24 47h38m-72 47h10l24-47m26-12 12 12-12 12"/>
+  </g>
+  <g stroke="#c1ccd8" stroke-width="3" fill="#edf2f7">
+    <path d="M336 170l7-75 41 37 48-48 48 48 58-36-10 74-41 44-55-44-53 46-43-46m43 46 108-2M432 84v86" fill="none"/>
+    <circle cx="343" cy="95" r="8"/><circle cx="432" cy="84" r="8"/>
+    <circle cx="538" cy="96" r="8"/><circle cx="487" cy="214" r="8"/>
+    <circle cx="379" cy="216" r="8"/>
+  </g>
+  <use href="#path" x="336" y="170" color="#196bc0"/>
+  <use href="#path" x="432" y="170" color="#df781f"/>
+  <circle cx="432" cy="170" r="13" stroke="white" stroke-width="3" fill="#304566"/>
+</svg>

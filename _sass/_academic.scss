@@ -1,0 +1,242 @@
+$academic-blue: #124f91;
+
+.publication,
+.experience {
+  display: grid;
+  align-items: center;
+  border-top: 1px solid $border-color;
+  font-family: "Source Sans 3", $sans-serif;
+
+  ul {
+    margin: 0;
+  }
+
+  li {
+    margin: 0;
+  }
+}
+
+.publication {
+  grid-template-columns: 38% 1fr;
+  gap: 1.7rem;
+  padding: 1.65rem 0;
+  scroll-margin-top: $masthead-height + 10px;
+  font-size: 0.94rem;
+
+  &:target h2 {
+    box-shadow: -0.2rem 0 $academic-blue;
+    padding-left: 0.55em;
+  }
+
+  h2 {
+    margin: 0;
+    font-family: inherit;
+    font-size: 1.16em;
+    line-height: 1.3;
+    color: $academic-blue;
+  }
+
+  p {
+    margin: 0.35em 0 0;
+  }
+
+  &__preview {
+    position: relative;
+    display: block;
+    box-shadow: 0 2px 9px rgba(23, 42, 65, 0.2);
+    cursor: zoom-in;
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    span {
+      position: absolute;
+      left: -0.3rem;
+      top: 0.4rem;
+      background: #103f92;
+      padding: 0.1em 0.85em;
+      color: #fff;
+      font-size: 0.8em;
+      font-weight: 600;
+    }
+  }
+
+  &__venue {
+    color: #596875;
+
+    strong {
+      display: inline-block;
+      margin-left: 0.45em;
+      padding: 0 0.5em;
+      font-size: 0.8em;
+      color: #125e55;
+      background: #def3ed;
+      border-radius: $border-radius;
+    }
+  }
+
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4em;
+    list-style: none;
+    padding: 0.65em 0 0;
+  }
+
+  li {
+    padding: 0.08em 0.6em;
+    border: 1px solid #bbcede;
+    border-radius: 1em;
+    font-size: 0.81em;
+    color: $academic-blue;
+  }
+
+  @include breakpoint(max-width $medium) {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+
+    &__preview {
+      width: 100%;
+      max-width: 25rem;
+      justify-self: center;
+    }
+  }
+}
+
+.publication + h2 {
+  margin-top: 0;
+  padding-top: 1em;
+  border-top: 1px solid $border-color;
+  font-size: 1.1em;
+}
+
+.experience {
+  grid-template-columns: 64px 1fr;
+  gap: 0.35em 1.1em;
+  padding: 1em 0;
+
+  &__logo {
+    align-self: start;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: contain;
+    border: 1px solid #dfe4e8;
+    border-radius: 12px;
+
+    &--bjtu, &--lenovo {
+      padding: 9%;
+    }
+  }
+
+  a {
+    font-size: 1.07em;
+    font-weight: 700;
+    color: $academic-blue;
+  }
+
+  .page__content & p {
+    margin: 0.15em 0 0;
+    font-weight: 600;
+  }
+
+  span {
+    display: inline-block;
+    margin-left: 0.6em;
+    color: #596875;
+    font-size: 0.94em;
+    font-weight: 400;
+  }
+
+  ul {
+    grid-column: 2;
+    padding-left: 1.1em;
+  }
+
+  @include breakpoint(max-width $small) {
+    grid-template-columns: 48px 1fr;
+    column-gap: 0.8em;
+
+    ul {
+      grid-column: 1 / -1;
+    }
+
+    span {
+      display: block;
+      margin: 0;
+    }
+  }
+}
+
+h2 + .experience {
+  border-top: none;
+}
+
+.project {
+  display: grid;
+  grid-template-columns: 31% 1fr;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.25rem 0;
+  border-top: 1px solid $border-color;
+  font: 0.94rem/1.45 "Source Sans 3", $sans-serif;
+
+  &__preview {
+    display: block;
+    cursor: zoom-in;
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: contain;
+      background: #fff;
+      border: 1px solid #dfe4e8;
+      border-radius: 6px;
+    }
+  }
+
+  h2 {
+    margin: 0;
+    font: bold 1.2em/1.25 "Source Sans 3", $sans-serif;
+
+    a {
+      color: $academic-blue;
+      text-decoration: none;
+    }
+  }
+
+  p {
+    margin: 0.4em 0 0;
+  }
+
+  &__organization {
+    color: #166c72;
+    font-size: 0.94em;
+    font-weight: 600;
+
+    a {
+      color: $academic-blue;
+    }
+
+    span {
+      color: #596875;
+      white-space: nowrap;
+    }
+  }
+
+  @include breakpoint(max-width $small) {
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
+
+    &__preview {
+      width: 100%;
+      max-width: 25rem;
+      justify-self: center;
+    }
+  }
+}

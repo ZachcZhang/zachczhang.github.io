@@ -1,0 +1,55 @@
+# Logos from https://zhang373.github.io/experience/ (HKUST and Tencent),
+# https://brandworld.lenovo.com/visual-identity/logo/ and https://www.bjtu.edu.cn/xxgk/xxbz/index.htm
+organizations:
+  hkust-gz:
+    name: The Hong Kong University of Science and Technology (Guangzhou)
+    url: https://www.hkust-gz.edu.cn/
+    logo: hkust.png
+  hkust:
+    name: The Hong Kong University of Science and Technology
+    url: https://hkust.edu.hk/
+    logo: hkust.png
+  bjtu:
+    name: Beijing Jiaotong University
+    url: https://www.bjtu.edu.cn/
+    logo: bjtu.png
+  tencent:
+    name: Tencent Computer Systems Company Limited
+    url: https://www.tencent.com/
+    logo: tencent.png
+  lenovo:
+    name: Lenovo Research Institute
+    url: https://research.lenovo.com/
+    logo: lenovo.png
+
+work:
+  - organization: hkust-gz
+    role: Research Assistant
+    period: Sep 2023 – Aug 2025
+    details:
+      - Conducted applied research on multimodal AI agents for healthcare.
+      - Designed and deployed AI systems for patients, clinicians, and medical researchers.
+      - Developed workflows for processing, annotating, and assessing the quality of medical data.
+  - organization: tencent
+    role: DevOps Engineer
+    period: Nov 2020 – Aug 2023
+    details:
+      - Focused on the reliability and stability of Tencent’s payment services under high concurrency.
+      - Supported production operations on Linux and Kubernetes and automated deployments through CI/CD pipelines.
+      - Monitored production payment services, processed transaction data, and analyzed transaction reports.
+  - organization: lenovo
+    role: Communications Research Intern
+    period: Apr 2019 – Aug 2019
+    details:
+      - Investigated how to increase aggregate throughput when multiple mobile devices transmit data concurrently over a local area network.
+
+education:
+  - organization: hkust-gz
+    role: Ph.D. in Data Science and Analytics
+    period: Sep 2025 – Present
+  - organization: hkust
+    role: M.Sc. in Telecommunications
+    period: Aug 2019 – Nov 2020
+  - organization: bjtu
+    role: B.E. in Signal and Control of Rail Transit
+    period: Sep 2014 – Jun 2019

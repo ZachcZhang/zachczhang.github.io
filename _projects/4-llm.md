@@ -1,14 +1,21 @@
 ---
-title: "Multimodal Medical LLM (In progress)"
+title: "Multimodal Medical LLM"
 collection: projects
 type: "med-llm"
 permalink: /projects/med-llm
-venue: "HKUST(GZ) Medical Data Inteligence Lab, "
+venue: "HKUST(GZ) Medical Data Intelligence Lab"
+partner: Guangzhou LBP Medicine Science & Technology Co., Ltd.
+overview:
+  order: 3
+  title: Multimodal Medical Case Retrieval
+  image: chatbot_2.jpeg
+  alt: Medical chatbot interface for exploring clinical cases
+  summary: A conversational agent searches clinical notes and diagnostic images to help clinicians find relevant cases in LBP’s archive.
 date: 2024-09-01
 location: "HKUST(GZ)"
 ---
 
-Medical MLLM Agent (Project in Progress), this service is a collaboration with Guangzhou LBP Medicine Science & Technology Co., Ltd.(688393.SH). Based on the MLLM Agent, it aims to complete multimodal retrieval and generation of a case library. It can search patient case records, diagnostic images, and other medical records, and provide MLLM consultation, offering reliable diagnostic assistance to medical personnel and patients. We are still conducting this research.
+The Medical MLLM Agent is a collaboration with Guangzhou LBP Medicine Science & Technology Co., Ltd.(688393.SH). Based on the MLLM Agent, it aims to complete multimodal retrieval and generation of a case library. It can search patient case records, diagnostic images, and other medical records, and provide MLLM consultation, offering reliable diagnostic assistance to medical personnel and patients.
 
 <small>Project Collaborator: Jiale Gu:<jialegu@hkust-gz.edu.cn>, Feiyu Huang:<feiyuhuang@hkust-gz.edu.cn>, [Ri Su](https://mcaloma.github.io/),Yonghao Si, Zhao Chen</small>
 

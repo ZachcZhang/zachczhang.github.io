@@ -33,6 +33,7 @@
 }
 
 .news__body {
+  grid-column: -2 / -1;
   position: relative;
   margin: 0;
   padding: 0 0 0 0.75rem;
@@ -80,6 +81,11 @@
 .news__tag--paper {
   color: #1f7a8c;
   background: mix(#fff, #1f7a8c, 88%);
+}
+
+.news__tag--ccf-a {
+  color: #214f92;
+  background: #e7effb;
 }
 
 .news__tag--award {

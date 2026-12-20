@@ -3,7 +3,14 @@ title: "Semi-automatic intelligent labeling"
 collection: projects
 type: "SAM"
 permalink: /projects/annotation
-venue: "HKUST(GZ) Medical Data Inteligence Lab, "
+venue: "HKUST(GZ) Medical Data Intelligence Lab"
+overview:
+  order: 2
+  title: Whole-Slide Image Annotation
+  image: architecture.jpg
+  alt: Architecture of the whole-slide image annotation system
+  summary: This open-source tool helps researchers mark and outline tissue regions on digitized pathology slides.
+  code: https://github.com/HKUSTMDI/mdi-sam-server
 date: 2023-11-01
 location: "HKUST(GZ)"
 ---

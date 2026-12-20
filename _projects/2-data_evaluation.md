@@ -3,7 +3,13 @@ title: "Data Evaluation System"
 collection: projects
 type: "Evaluation"
 permalink: /projects/data-evaluation-system
-venue: "HKUST(GZ) Medical Data Inteligence Lab, "
+venue: "HKUST(GZ) Medical Data Intelligence Lab"
+overview:
+  order: 5
+  title: Cell Image Annotation Review
+  image: redunet_result.png
+  alt: Comparison of cell image features before and after data screening
+  summary: This review tool flags missing, misplaced, or incorrect cell labels in microscopy images for researchers to check.
 date: 2024-02-19
 location: "HKUST(GZ)"
 ---

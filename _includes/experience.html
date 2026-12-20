@@ -1,0 +1,15 @@
+{% for entry in include.entries %}
+  {% assign org = site.data.experience.organizations[entry.organization] %}
+  <div class="experience">
+    <img class="experience__logo experience__logo--{{ entry.organization }}" src="{{ org.logo | prepend: '/images/logos/' | relative_url }}" alt="" width="64" height="64">
+    <div>
+      <a href="{{ org.url }}">{{ org.name }}</a>
+      <p>{{ entry.role }} <span>{{ entry.period }}</span></p>
+    </div>
+    {% if entry.details %}
+      <ul>
+        {% for detail in entry.details %}<li>{{ detail }}</li>{% endfor %}
+      </ul>
+    {% endif %}
+  </div>
+{% endfor %}
